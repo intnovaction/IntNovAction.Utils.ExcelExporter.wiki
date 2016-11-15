@@ -1,4 +1,3 @@
-#PoC
 Permite exportar un IEnumerable a una hoja excel. Aplicando formato a las filas en base a valores de cada uno de los elementos del IEnumerable.
 
 Puede generar las columnas del excel leyendo los valores del atributo Display (Name, Order...)
